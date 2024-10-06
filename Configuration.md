@@ -34,5 +34,5 @@ The `ApplicationConfiguration` class reads configuration values from a YAML file
 4. Add plane header & drag variable in yaml
 ```yaml
 plane:
-  drag: 0.25  # Float value for the thread frequency in seconds
+  drag: 0.25  # Float value for the drag value
 ```
