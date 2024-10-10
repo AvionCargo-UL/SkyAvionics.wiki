@@ -5,7 +5,8 @@
 ### start_application
 This method is responsible for launching the application after it has been initialized through the `build_application` method. This method orchestrates the startup process by ensuring that each class or module is launched in the correct order to guarantee the proper functioning of the application.
 
-:warning: Call this method **after** `build_application`.
+>[!WARNING]
+>Call this method **after** `build_application`.
 
 ### build_application
 This method is responsible for constructing the entire application. It ensures that all necessary services, classes, and dependencies are instantiated and properly configured before the application is started.
