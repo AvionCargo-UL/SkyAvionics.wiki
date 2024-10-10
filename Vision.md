@@ -19,8 +19,6 @@ In order to operate this class, you will need to pass the `camera_distortion` an
 > [!TIP]
 > See [How to configure camera]() section to know about these two parameters.
 
-:point_right: `Calculate` need the arUco corners and returns an `Angle`.
-
 ## Why flipping axis ?
 ```
 TAG:                    CAMERA:
