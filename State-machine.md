@@ -35,7 +35,7 @@ It defines 3 methods:
 
 All states that derive from `State` must implement these three methods. 🛠️
 
-> **Tip 💡:**  
+> [!TIP]  
 > Remember, concrete classes are just classes! You can define custom methods and constructors to pass anything into them.
 
 ### How to Change State 🔄
