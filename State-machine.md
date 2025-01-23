@@ -1,7 +1,7 @@
 # State Machine 🏗️
 
 ## Package Purpose 🎯
-The purpose of the state machine package is to provide decision-making capabilities to the plane. ✈️
+The purpose of the state machine package is to provide decision-making capabilities to the plane.
 
 ## StateMachine ⚙️
 The `StateMachine` class is the core of the state machine pattern.  
@@ -10,7 +10,7 @@ The machine contains all the states that can be used and also holds the current 
 In order to build the state machine, you need to provide all possible states and the initial state.  
 All possible states, called `states`, are a dictionary that maps a state enum to a real state implementation.
 
-To run the machine, you need to periodically call the `execute` method. ⏳
+To run the machine, you need to periodically call the `execute` method.
 
 ### How to Build the State Machine 🛠️
 #### Define Used States 📝
@@ -46,7 +46,9 @@ def execute(self) -> StateEnum:
     if true:
        return StateEnum.MY_NEXT_STATE
 ```
-Return nothing if you don't need to switch the state. 🚫
+
+> [!NOTE]
+> Return nothing if you don't need to switch the state.
 
 ## How to Create a New State ➕
 1. Create a new class in the `state_machine/states/` folder:
