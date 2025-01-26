@@ -1,3 +1,8 @@
+## Configure Camera
+
+## Configure Serial Link
+
+
 ## Setup as hotspot
 ```bash
 sudo nmcli device wifi hotspot ssid <hotspot name> password <hotspot password> ifname wlan0
