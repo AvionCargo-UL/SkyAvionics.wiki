@@ -9,9 +9,18 @@ git clone https://github.com/AvionCargo-UL/SkyAvionics.git
 ```
 
 ## Configure Camera
+![RPI Pinout](https://github.com/user-attachments/assets/a5ecc347-5ee5-46de-a1ca-560775bbadbd)
 
 ## Configure Serial Link
-Execute `sudo raspi-config` then go to `interface > haha`
+** BE VERY CAREFUL TO NEVER CONNECT THE 5V FOR SERIAL COMMUNICATION **
+Use Tx/Rx and Ground on the RPI and on the serial device
+![RPI Pinout](https://github.com/user-attachments/assets/a5ecc347-5ee5-46de-a1ca-560775bbadbd)
+
+Execute `sudo raspi-config` then go to `interface options`
+
+Would you like a login shell to be accessible over serial? `<no>`
+Would you like the serial port hardware to be enabled? `<yes>`
+
 
 ## Setup as hotspot
 ```bash
