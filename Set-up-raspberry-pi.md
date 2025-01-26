@@ -19,6 +19,7 @@ Use Tx/Rx and Ground on the RPI and on the serial device
 Execute `sudo raspi-config` then go to `interface options`
 
 Would you like a login shell to be accessible over serial? `<no>`
+
 Would you like the serial port hardware to be enabled? `<yes>`
 
 
