@@ -3,7 +3,7 @@ This might take up to 20-45 minutes to do this action.
 ```bash
 sudo apt-get update
 sudo apt-get upgrade
-``
+```
 
 ## Clone the project
 Move to the `Documents` directory:
