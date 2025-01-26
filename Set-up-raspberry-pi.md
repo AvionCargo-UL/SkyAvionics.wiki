@@ -36,7 +36,7 @@ sudo nmcli device wifi hotspot ssid <hotspot name> password <hotspot password> i
 
 ## Download Pyenv
 The instructions below are explained in detail here:
-https://github.com/pyenv/pyenv?tab=readme-ov-file#b-set-up-your-shell-environment-for-pyenv
+https://github.com/pyenv/pyenv?tab=readme-ov-file#a-getting-pyenv
 
 **Before any installation of a new python version**
 ```bash
