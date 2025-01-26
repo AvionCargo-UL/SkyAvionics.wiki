@@ -18,8 +18,7 @@ git clone https://github.com/AvionCargo-UL/SkyAvionics.git
 ## Configure Camera
 
 ## Configure Serial Link
-** BE VERY CAREFUL TO NEVER CONNECT THE 5V FOR SERIAL COMMUNICATION **
-Use Tx/Rx and Ground on the RPI and on the serial device
+Use Tx/Rx and Ground on the RPI and on the serial device.
 
 ![RPI Pinout](https://github.com/user-attachments/assets/a5ecc347-5ee5-46de-a1ca-560775bbadbd)
 
