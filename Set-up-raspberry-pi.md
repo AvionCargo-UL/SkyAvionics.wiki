@@ -1,3 +1,13 @@
+## Clone the project
+Move to the `Documents` directory:
+```bash
+cd /home/pi/Documents
+```
+Then clone the project
+```bash
+git clone https://github.com/AvionCargo-UL/SkyAvionics.git
+```
+
 ## Configure Camera
 
 ## Configure Serial Link
