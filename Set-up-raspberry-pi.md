@@ -1,7 +1,7 @@
 ## Configure Camera
 
 ## Configure Serial Link
-
+Execute `sudo raspi-config` then go to `interface > haha`
 
 ## Setup as hotspot
 ```bash
