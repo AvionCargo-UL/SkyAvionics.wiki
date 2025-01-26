@@ -1,3 +1,10 @@
+## First step
+```bash
+sudo apt-get update
+sudo apt-get upgrade
+```
+
+
 ## Clone the project
 Move to the `Documents` directory:
 ```bash
