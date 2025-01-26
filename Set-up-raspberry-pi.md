@@ -59,26 +59,22 @@ To install the last python 3.10
 ```bash
 pyenv install 3.10.16
 ```
-5. Clone the git repo
-```bash
-sudo apt install git
-git clone https://github.com/AvionCargo-UL/SkyAvionics.git
-```
 
-6. Create a virtual environnement
-Create:
+### To work with environnement
+
+Create a virtual environnement
 ```bash
 pyenv virtualenv 3.10.16 SkyAvionics-env-3.10.16
 ```
-Activate:
+Activate
 ```bash
 pyenv activate SkyAvionics-env-3.10.16
 ```
-Install the librairies:
+Install the librairies
 ```bash
-pip install requirements.txt requirements-dev.txt
+pip install -r requirements.txt requirements-dev.txt
 ```
-Deactivate:
+Deactivate
 ```bash
 pyenv deactivate
 ```
