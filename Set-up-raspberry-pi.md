@@ -59,6 +59,7 @@ To install the last python 3.10
 ```bash
 pyenv install 3.10.16
 ```
+**This command might take a while, do not kill it if it's running.**
 
 ### To work with environnement
 
