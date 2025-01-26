@@ -1,4 +1,4 @@
-## On raspberry pi
+## Download Pyenv
 The instructions below are explained in detail here:
 https://github.com/pyenv/pyenv?tab=readme-ov-file#b-set-up-your-shell-environment-for-pyenv
 
