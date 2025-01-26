@@ -73,7 +73,7 @@ Deactivate:
 pyenv deactivate
 ```
 
-# Watchdog Configuration for Raspberry Pi
+## Watchdog Configuration for Raspberry Pi
 
 This guide provides steps to enable and configure the watchdog on your Raspberry Pi to ensure the system can automatically restart if it becomes unresponsive.
 
