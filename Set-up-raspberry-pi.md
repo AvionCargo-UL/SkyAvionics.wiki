@@ -22,33 +22,7 @@ sudo nmcli device wifi hotspot ssid <hotspot name> password <hotspot password> i
 The instructions below are explained in detail here:
 https://github.com/pyenv/pyenv?tab=readme-ov-file#b-set-up-your-shell-environment-for-pyenv
 
-1. Install Pyenv
-```bash
-curl https://pyenv.run | bash
-```
-
-2. Set up shell environnement
-Run this first:
-```bash
-echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bashrc
-echo ''[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bashrc
-echo 'eval "$(pyenv init --path)"' >> ~/.bashrc
-```
-Then:
-```bash
-echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.profile
-echo ''[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.profile
-echo 'eval "$(pyenv init - bash)"' >> ~/.profile
-```
-
-3. Restart the shell
-```bash
-exec "$SHELL"
-```
-
-4. Install python
-Before any installation of python version, you should do the following:
-
+**Before any installation of a new python version**
 ```bash
 sudo apt update; sudo apt install build-essential libssl-dev zlib1g-dev \
 libbz2-dev libreadline-dev libsqlite3-dev curl git \
