@@ -1,5 +1,7 @@
 ## Setup as hotspot
+```bash
 sudo nmcli device wifi hotspot ssid <hotspot name> password <hotspot password> ifname wlan0
+```
 
 ## Download Pyenv
 The instructions below are explained in detail here:
