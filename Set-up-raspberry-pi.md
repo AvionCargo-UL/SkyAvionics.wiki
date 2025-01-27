@@ -45,7 +45,7 @@ libbz2-dev libreadline-dev libsqlite3-dev curl git \
 libncursesw5-dev xz-utils tk-dev libxml2-dev libxmlsec1-dev libffi-dev liblzma-dev
 ```
 
-To install the last python 3.10
+To install the last python 3.10. **This command might take a while, do not kill it if it's running.**
 ```bash
 pyenv install 3.10.16
 ```
