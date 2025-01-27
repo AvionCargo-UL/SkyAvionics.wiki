@@ -26,10 +26,14 @@ pip install -r dev-requirements.txt
 sudo apt update
 sudo apt install libcamera-tools
 ```
-Install picamzero
+
+Verify a camera is available
 ```bash
-sudo apt update
-sudo apt install python3-picamzero
+rpicam-hello
+```
+Install picamera2
+```bash
+sudo apt install -y python3-picamera2
 ```
 
 ## Configure Serial Link
@@ -49,41 +53,17 @@ Would you like the serial port hardware to be enabled? `<yes>`
 sudo nmcli device wifi hotspot ssid <hotspot name> password <hotspot password> ifname wlan0
 ```
 
-## Download Pyenv
+## Virtual environnements
+To keep a stable version of python, we **were** using pyenv. 
+
 The instructions below are explained in detail here:
 https://github.com/pyenv/pyenv?tab=readme-ov-file#a-getting-pyenv
 
-**Before any installation of a new python version**
-```bash
-sudo apt update; sudo apt install build-essential libssl-dev zlib1g-dev \
-libbz2-dev libreadline-dev libsqlite3-dev curl git \
-libncursesw5-dev xz-utils tk-dev libxml2-dev libxmlsec1-dev libffi-dev liblzma-dev
-```
+However, since picamzero is sensible to other installations, it's not recommended to use enviromments for [for that purpous](https://www.reddit.com/r/raspberry_pi/comments/1axt0t9/downgrading_raspberry_pi_5_python_3112_to_310/).
 
-To install the last python 3.10. **This command might take a while, do not kill it if it's running.**
-```bash
-pyenv install 3.10.16
-```
-**This command might take a while, do not kill it if it's running.**
+Install all packages on the global python version.
 
-### To work with environnement
-
-Create a virtual environnement
-```bash
-pyenv virtualenv 3.10.16 SkyAvionics-env-3.10.16
-```
-Activate
-```bash
-pyenv activate SkyAvionics-env-3.10.16
-```
-Install the librairies
-```bash
-pip install -r requirements.txt requirements-dev.txt
-```
-Deactivate
-```bash
-pyenv deactivate
-```
+**Keep a version at 3.11 or less.**
 
 ## Watchdog Configuration for Raspberry Pi
 
