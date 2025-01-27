@@ -22,21 +22,19 @@ pip install -r dev-requirements.txt
 ```
 
 ## Configure Camera
+
+For all the informations in details: https://datasheets.raspberrypi.com/camera/picamera2-manual.pdf
+
+As of mid-September 2022, Picamera2 is pre-installed in all Raspberry Pi OS images. You can update it with a full
+system update, or via the terminal with:
+
 ```bash
-sudo apt update
-sudo apt install libcamera-tools
+sudo apt install -y python3-picamera2
 ```
 
 Verify a camera is available
 ```bash
 rpicam-hello
-```
-Install picamera2
-
-*Note : *In theory it should be installed by default on a recent image of raspberrypi.
-
-```bash
-sudo apt install -y python3-picamera2
 ```
 
 ## Configure Serial Link
