@@ -15,7 +15,15 @@ Then clone the project
 git clone https://github.com/AvionCargo-UL/SkyAvionics.git
 ```
 
+Install the librairies
+pip install -r requirements.txt
+pip install -r dev-requirements.txt
+
 ## Configure Camera
+```bash
+sudo apt update
+sudo apt install libcamera-tools
+```
 
 ## Configure Serial Link
 Use Tx/Rx and Ground on the RPI and on the serial device.
