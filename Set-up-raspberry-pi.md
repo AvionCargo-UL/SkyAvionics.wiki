@@ -17,7 +17,7 @@ Then clone from github
 git clone https://github.com/AvionCargo-UL/SkyAvionics.git
 ```
 
-###Install the librairies
+### Install the librairies
 
 **Very important note :** Normally librairies need to be installed with PEP668 standards, which involve using `sudo apt install python-*pythonpackage*`. However, this implies that librairies need to be registered in the `apt` server, which is not always the case with smaller independant librairies like `pymavlink`. Since we can't go for virtual environnements because of picamera2 (see lower), we are constrained to use the global python installation. Hence, we need to use the `--break-system-packages` argument. This is something to be very careful about later on in the future, as packages that change may cause the system to crash. 
 
@@ -25,6 +25,9 @@ git clone https://github.com/AvionCargo-UL/SkyAvionics.git
 pip install -r requirements.txt --break-system-packages
 pip install -r dev-requirements.txt --break-system-packages
 ```
+
+### About changing python version
+This seems to be very precarious, as all `apt` dependencie are fragile and unstable. The whole system is built around the version installed with the os, and is the only version «certified» as stable.
 
 # Configuring the camera
 
