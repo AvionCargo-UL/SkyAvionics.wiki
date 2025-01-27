@@ -16,8 +16,10 @@ git clone https://github.com/AvionCargo-UL/SkyAvionics.git
 ```
 
 Install the librairies
+```bash
 pip install -r requirements.txt
 pip install -r dev-requirements.txt
+```
 
 ## Configure Camera
 ```bash
