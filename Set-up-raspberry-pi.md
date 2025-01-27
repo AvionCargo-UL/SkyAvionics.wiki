@@ -32,6 +32,9 @@ Verify a camera is available
 rpicam-hello
 ```
 Install picamera2
+
+*Note : *In theory it should be installed by default on a recent image of raspberrypi.
+
 ```bash
 sudo apt install -y python3-picamera2
 ```
