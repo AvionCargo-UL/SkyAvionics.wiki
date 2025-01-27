@@ -26,6 +26,17 @@ pip install -r requirements.txt --break-system-packages
 pip install -r dev-requirements.txt --break-system-packages
 ```
 
+Librairies should be
+```
+opencv-python==4.10.0.84
+opencv-contrib-python==4.10.0.84
+pyYAML==6.0.2
+numpy==1.24.2
+dronekit==2.9.2
+pymavlink==2.4.41
+pyserial==3.5
+```
+
 ### About changing python version
 This seems to be very precarious, as all `apt` dependencie are fragile and unstable. The whole system is built around the version installed with the os, and is the only version «certified» as stable.
 
