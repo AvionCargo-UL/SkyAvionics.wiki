@@ -62,7 +62,7 @@ To keep a stable version of python, we **were** using pyenv.
 The instructions below are explained in detail here:
 https://github.com/pyenv/pyenv?tab=readme-ov-file#a-getting-pyenv
 
-However, since picamzero is sensible to other installations, it's not recommended to use enviromments for [for that purpous](https://www.reddit.com/r/raspberry_pi/comments/1axt0t9/downgrading_raspberry_pi_5_python_3112_to_310/).
+However, since picamera2 is sensible to other installations, it's not recommended to use enviromments for [for that purpous](https://www.reddit.com/r/raspberry_pi/comments/1axt0t9/downgrading_raspberry_pi_5_python_3112_to_310/).
 
 Install all packages on the global python version.
 
