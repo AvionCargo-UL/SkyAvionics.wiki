@@ -26,6 +26,11 @@ pip install -r dev-requirements.txt
 sudo apt update
 sudo apt install libcamera-tools
 ```
+Install picamzero
+```bash
+sudo apt update
+sudo apt install python3-picamzero
+```
 
 ## Configure Serial Link
 Use Tx/Rx and Ground on the RPI and on the serial device.
