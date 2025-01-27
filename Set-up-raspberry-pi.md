@@ -1,21 +1,23 @@
 ## First step
+
+### Update the os
 This might take up to 20-45 minutes to do this action.
 ```bash
 sudo apt-get update
 sudo apt-get upgrade
 ```
 
-## Clone the project
+### Clone the project
 Move to the `Documents` directory:
 ```bash
 cd /home/pi/Documents
 ```
-Then clone the project
+Then clone from github
 ```bash
 git clone https://github.com/AvionCargo-UL/SkyAvionics.git
 ```
 
-Install the librairies
+###Install the librairies
 
 **Very important note :** Normally librairies need to be installed with PEP668 standards, which involve using `sudo apt install python-*pythonpackage*`. However, this implies that librairies need to be registered in the `apt` server, which is not always the case with smaller independant librairies like `pymavlink`. Since we can't go for virtual environnements because of picamera2 (see lower), we are constrained to use the global python installation. Hence, we need to use the `--break-system-packages` argument. This is something to be very careful about later on in the future, as packages that change may cause the system to crash. 
 
@@ -24,7 +26,7 @@ pip install -r requirements.txt --break-system-packages
 pip install -r dev-requirements.txt --break-system-packages
 ```
 
-## Configure Camera
+# Configuring the camera
 
 For all the informations in details: https://datasheets.raspberrypi.com/camera/picamera2-manual.pdf
 
@@ -52,12 +54,12 @@ Would you like a login shell to be accessible over serial? `<no>`
 Would you like the serial port hardware to be enabled? `<yes>`
 
 
-## Setup as hotspot
+# Setup as hotspot
 ```bash
 sudo nmcli device wifi hotspot ssid <hotspot name> password <hotspot password> ifname wlan0
 ```
 
-## Virtual environnements
+# Virtual environnements
 To keep a stable version of python, we **were** using pyenv. 
 
 The instructions below are explained in detail here:
@@ -69,7 +71,7 @@ Install all packages on the global python version.
 
 **Keep a version at 3.11 or less.**
 
-## Watchdog Configuration for Raspberry Pi
+# Watchdog Configuration for Raspberry Pi
 
 This guide provides steps to enable and configure the watchdog on your Raspberry Pi to ensure the system can automatically restart if it becomes unresponsive.
 
