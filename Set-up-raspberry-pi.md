@@ -88,11 +88,10 @@ To keep a stable version of python, we **were** using pyenv.
 The instructions below are explained in detail here:
 https://github.com/pyenv/pyenv?tab=readme-ov-file#a-getting-pyenv
 
-However, since picamera2 is sensible to other installations, it's not recommended to use enviromments for [for that purpous](https://www.reddit.com/r/raspberry_pi/comments/1axt0t9/downgrading_raspberry_pi_5_python_3112_to_310/).
+However, `picamera2` is not meant to be installed on a virtual environnement [for that purpous](https://www.reddit.com/r/raspberry_pi/comments/1axt0t9/downgrading_raspberry_pi_5_python_3112_to_310/).
+This is why this project does not use virtual environnements. 
 
-Install all packages on the global python version.
-
-**Keep a version at 3.11 or less.**
+**Always make sure python version is `3.11`**.
 
 # Watchdog Configuration for Raspberry Pi
 
@@ -139,6 +138,3 @@ This guide provides steps to enable and configure the watchdog on your Raspberry
      ```bash
      sudo systemctl status watchdog
      ```
-
-
-# # 
