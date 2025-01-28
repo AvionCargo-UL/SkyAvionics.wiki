@@ -37,6 +37,12 @@ pymavlink==2.4.41
 pyserial==3.5
 ```
 
+The most critical dependencies are with `numpy`, `opencv`, and `picamera`. Please always use the latest **stable version** if you need to upgrade because of dependency errors. They will often come as en error message like
+
+```
+ValueError: numpy.dtype size changed, may indicate binary incompatibility. Expected 96 from C header, got 88 from PyObject.
+```
+
 ### About changing python version
 This seems to be very precarious, as all `apt` dependencie are fragile and unstable. The whole system is built around the version installed with the os, and is the only version «certified» as stable.
 
