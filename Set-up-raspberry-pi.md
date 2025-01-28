@@ -1,5 +1,8 @@
 ## First step
 
+### Install the os
+To run the application, use `Raspberry Pi Os (64 bit)` with desktop. Make sure the SD card is **new** and formatted accordingly to the requirements (usually `FAT32`).
+
 ### Update the os
 This might take up to 20-45 minutes to do this action.
 ```bash
