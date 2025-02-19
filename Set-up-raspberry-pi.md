@@ -78,6 +78,8 @@ Would you like the serial port hardware to be enabled? `<yes>`
 
 
 # Setup as hotspot
+See the [link](https://www.raspberrypi.com/tutorials/host-a-hotel-wifi-hotspot/) to setup the RPI.
+
 ```bash
 sudo nmcli device wifi hotspot ssid <hotspot name> password <hotspot password> ifname wlan0
 ```
