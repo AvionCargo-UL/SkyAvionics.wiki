@@ -84,6 +84,15 @@ See the [link](https://www.raspberrypi.com/tutorials/host-a-hotel-wifi-hotspot/)
 sudo nmcli device wifi hotspot ssid <hotspot name> password <hotspot password> ifname wlan0
 ```
 
+Then get the UUID:
+```bash
+ nmcli connection
+```
+
+```bash
+sudo nmcli connection modify <hotspot UUID> connection.autoconnect yes connection.autoconnect-priority 100
+```
+
 # Virtual environnements
 To keep a stable version of python, we **were** using pyenv. 
 
