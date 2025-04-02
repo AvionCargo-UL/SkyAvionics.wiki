@@ -37,16 +37,6 @@ cd rtl8812au
 sudo make dkms_install
 ```
 
-### For **RTL8811CU / RTL8821CU** Chipsets:
-
-If you're using the **RTL8811CU** or **RTL8821CU** chipset, use the following steps:
-
-```bash
-git clone https://github.com/brektrou/rtl8821CU.git
-cd rtl8821CU
-sudo ./dkms-install.sh
-```
-
 ## 3. Verify Installation
 
 After installation, reboot your Raspberry Pi:
